@@ -1,0 +1,3 @@
+# Runs entirely on the Python standard library — no dependencies required.
+anthropic>=0.40.0   # optional: only if you route tie-breaks through the model
+pytest>=7.0
